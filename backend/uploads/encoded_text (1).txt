@@ -1,0 +1,85 @@
+🖼️ In Image Steganography – Is it Possible to Hide Text, any File, Audio, Video?
+
+| Data Type | Possible? | Practical? | Recommended |
+| --------- | --------- | ---------- | ----------- |
+| Text      | ✅ Yes     | ✅ Yes      | ⭐⭐⭐⭐⭐       |
+| File      | ✅ Yes     | ⚠️ Medium  | ⭐⭐⭐⭐        |
+| Audio     | ✅ Yes     | ⚠️ Low     | ⭐⭐          |
+| Video     | ⚠️ Yes    | ❌ No       | ⭐           |
+
+
+
+
+🖼️ Image Steganography – DOABLE ONLY
+Data Type	Doable?
+Text	✅ Yes
+File (TXT, PDF – small)	✅ Yes
+
+--------------------------------------------------------------------------------------------------
+
+
+🔊 In Audio Steganography – Can We Hide Text, any File, Image, Video?
+
+| Data Type | Possible | Practical | Recommended |
+| --------- | -------- | --------- | ----------- |
+| Text      | ✅ Yes    | ✅ Yes     | ⭐⭐⭐⭐⭐       |
+| File      | ✅ Yes    | ⚠️ Medium | ⭐⭐⭐⭐        |
+| Image     | ✅ Yes    | ⚠️ Low    | ⭐⭐          |
+| Video     | ⚠️ Yes   | ❌ No      | ⭐           |
+
+
+🔊 Audio Steganography – DOABLE ONLY
+Data Type	Doable?
+Text	✅ Yes
+File (small)	✅ Yes
+
+----------------------------------------------------------------------------------------
+
+
+In Text File Steganography – Can We Hide Audio, any File, Image, Video?
+
+
+| Data Type | Possible? | Practical? | Recommended |
+| --------- | --------- | ---------- | ----------- |
+| Text      | ✅ Yes     | ✅ Yes      | ⭐⭐⭐⭐⭐       |
+| File      | ⚠️ Yes    | ❌ No       | ⭐           |
+| Image     | ⚠️ Yes    | ❌ No       | ⭐           |
+| Audio     | ❌ No      | ❌ No       | ❌           |
+| Video     | ❌ No      | ❌ No       | ❌           |
+
+
+📝 Text File Steganography – DOABLE ONLY
+Data Type	Doable?
+Text	✅ Yes
+
+
+----------------------------------------------------------------------------------------
+
+
+🎥 In Video Steganography – Can We Hide Text, Audio, Image, Any File?
+
+| Data Type | Possible? | Practical? | Recommended |
+| --------- | --------- | ---------- | ----------- |
+| Text      | ✅ Yes     | ✅ Yes      | ⭐⭐⭐⭐⭐       |
+| Image     | ✅ Yes     | ✅ Yes      | ⭐⭐⭐⭐        |
+| Audio     | ✅ Yes     | ⚠️ Medium  | ⭐⭐⭐         |
+| Any File  | ✅ Yes     | ✅ Yes      | ⭐⭐⭐⭐⭐       |
+
+
+
+
+🎥 Video Steganography – DOABLE ONLY
+Data Type	Doable?
+Text	✅ Yes
+Image	✅ Yes
+Audio	✅ Yes
+Any File	✅ Yes
+
+
+----------------------------------------------------------------------------------------
+
+
+
+
+
+​‌‌‌‌​​‌​‌‌​​‌​‌​‌‌‌​​‌‌​‌‌‌​​‌‌​‌‌‌​​‌‌​​‌​​​‌‌​​‌​​​‌‌​​‌​​​‌‌​​‌​​​‌‌​​‌​​​‌‌
